@@ -1,0 +1,11 @@
+# Halleck Ln, Tallahassee, FL 32312: Homes & Values
+
+> 24 homes on Halleck Ln, Tallahassee, FL 32312. Median assessed value: $386,657. Built between 2008 and 2012.
+
+## Highlights
+
+1. 24 homes on Halleck Ln, Tallahassee, FL 32312. Median assessed value: $386,657. Built between 2008 and 2012.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/home/fl/32312/halleck-ln](https://www.aptologia.com/us/home/fl/32312/halleck-ln)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0

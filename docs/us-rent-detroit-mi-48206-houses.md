@@ -1,0 +1,14 @@
+# 51 Houses for Rent in ZIP 48206 (Detroit area) (from $1,100)
+
+> Houses for Rent in ZIP 48206 (Detroit area): 51 listings, from $1,100. Median $1,390/mo. Prices in USD per month. Figures from active listings, without…
+
+## Highlights
+
+1. How much do you need to earn to rent a house in ZIP 48206 (Detroit area)? About $55,600 a year before taxes, so the median rent of $1,390 takes 30% of your income.
+2. What is the median rent of houses for rent in ZIP 48206 (Detroit area)? There are 51 houses for rent in ZIP 48206 (Detroit area) today. The median rent is $1,390 per month; 8 in 10 are between $1,150 and $1,850. Per sq ft: $1.00.
+3. How many houses for rent in ZIP 48206 (Detroit area) are there? 51 active listings as of December 18, 2026, without duplicates.
+4. How many 1, 2 and 3 bedroom houses are for rent in ZIP 48206 (Detroit area)? 2 bedrooms: 11 (median $1,150); 3 bedrooms: 29 (median $1,390); 4+ bedrooms: 11 (median $1,450).
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/rent/detroit-mi/48206/houses](https://www.aptologia.com/us/rent/detroit-mi/48206/houses)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0

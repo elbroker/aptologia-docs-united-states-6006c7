@@ -1,0 +1,12 @@
+# 14 Pet-Friendly Apartments for Rent in ZIP 22041 (Falls Church area)
+
+> Pet-Friendly Apartments for Rent in ZIP 22041 (Falls Church area): 14 listings, from $2,229. Median $2,692/mo. Prices in USD per month. Figures from active…
+
+## Key findings
+
+1. What is the median rent of pet-friendly apartments for rent in ZIP 22041 (Falls Church area)? There are 14 pet-friendly apartments for rent in ZIP 22041 (Falls Church area) today. The median rent is $2,692 per month; 8 in 10 are between $2,229 and $3,890. Per sq ft: $2.83.
+2. How many pet-friendly apartments for rent in ZIP 22041 (Falls Church area) are there? 14 active listings as of December 18, 2026, without duplicates.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/rent/falls-church-va/22041/pet-friendly](https://www.aptologia.com/us/rent/falls-church-va/22041/pet-friendly)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0

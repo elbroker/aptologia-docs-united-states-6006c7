@@ -1,0 +1,11 @@
+# Magnolia Dr, Ellenton, FL 34222: Homes & Values
+
+> 11 homes on Magnolia Dr, Ellenton, FL 34222. Median assessed value: $301,283. Built between 1959 and 1999.
+
+## Key figures
+
+1. 11 homes on Magnolia Dr, Ellenton, FL 34222. Median assessed value: $301,283. Built between 1959 and 1999.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/home/fl/34222/magnolia-dr](https://www.aptologia.com/us/home/fl/34222/magnolia-dr)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0

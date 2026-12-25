@@ -1,0 +1,13 @@
+# North Yarmouth, ME Median Household Income: $129,267
+
+> The median household in North Yarmouth, ME makes $129,267 a year, 73% more than in Maine. Typical rent takes 16% of it.
+
+## What the data shows
+
+1. What income do you need to rent in North Yarmouth? About $68,320 a year for the typical rent of $1,708, if rent is 30% of income.
+2. The median household in North Yarmouth, ME makes $129,267 a year, 73% more than in Maine. Typical rent takes 16% of it.
+3. What is the median household income in North Yarmouth, ME? $129,267 a year, or $10,772 a month.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/median-income/north-yarmouth-me](https://www.aptologia.com/us/median-income/north-yarmouth-me)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
